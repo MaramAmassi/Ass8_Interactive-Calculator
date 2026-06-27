@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1> Interactive Calculator</h1>
+        <p>Ass 08 — JavaScript Basics</p>
+    </header>
+
+    <div class="calculator-container">
+
+        <div class="calculator">
+
+            <h2>JAVASCRIPT CALCULATOR</h2>
+
+            <div id="display" class="display">0</div>
+
+            <div class="buttons">
+
+                <button class="danger" onclick="clearDisplay()">C</button>
+                <button class="danger" onclick="deleteLast()">⌫</button>
+                <button class="operator" onclick="append('%')">%</button>
+                <button class="operator" onclick="append('/')">÷</button>
+
+                <button onclick="append('7')">7</button>
+                <button onclick="append('8')">8</button>
+                <button onclick="append('9')">9</button>
+                <button class="operator" onclick="append('*')">×</button>
+
+                <button onclick="append('4')">4</button>
+                <button onclick="append('5')">5</button>
+                <button onclick="append('6')">6</button>
+                <button class="operator" onclick="append('-')">−</button>
+
+                <button onclick="append('1')">1</button>
+                <button onclick="append('2')">2</button>
+                <button onclick="append('3')">3</button>
+                <button class="operator" onclick="append('+')">+</button>
+
+                <button class="zero" onclick="append('0')">0</button>
+                <button onclick="append('.')">.</button>
+
+                <button class="equal" onclick="calculate()">=</button>
+
+            </div>
+        </div>
+
+        <div class="history-box">
+            <h3>Calculation History</h3>
+            <ul id="history"></ul>
+        </div>
+
+    </div>
+   <footer class="calculator-footer">
+    <h3>Keyboard Shortcuts</h3>
+
+    <div class="instructions">
+        <p>
+            Use <kbd>0-9</kbd> for numbers,
+            <kbd>+ - * /</kbd> for operators,
+            <kbd>Enter</kbd> or <kbd>=</kbd> to calculate,
+            <kbd>Escape</kbd> to clear,
+            <kbd>Backspace</kbd> to delete.
+        </p>
+    </div>
+     <hr>
+
+
+    <div class="footer-text">
+        Al-Aqsa University — Web Development _MaramAmassi
+    </div>
+</footer>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
